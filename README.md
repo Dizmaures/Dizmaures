@@ -34,13 +34,17 @@ I'm Kristaps, a developer from Latvia who enjoys turning ideas into clean, worki
 
 <table>
   <tr>
+      <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Dizmaures/personal-finance-tracker">Personal Finance Tracker</a></h3>
-      <p>Track income and expenses, with interactive charts for spending by category and balance over time.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly"/>
+      <h3><a href="https://github.com/Dizmaures/TroksDetailing">Troks Detailing</a></h3>
+      <p>Multilingual website (LV / RU / EN) for an auto detailing studio: price calculator, booking with photo quotes, before/after slider, SEO and analytics.</p>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+      <p><a href="https://dizmaures.github.io/TroksDetailing/">Live site</a></p>
     </td>
+    <td width="50%" valign="top"></td>
+  </tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Dizmaures/ilonamua">Ilona Mua Studio</a></h3>
       <p>Responsive website for a makeup and PMU studio: interactive price list, booking form and portfolio gallery.</p>
@@ -48,6 +52,13 @@ I'm Kristaps, a developer from Latvia who enjoys turning ideas into clean, worki
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
       <p><a href="https://dizmaures.github.io/ilonamua/">Live site</a></p>
+    </td>
+        <td width="50%" valign="top">
+      <h3><a href="https://github.com/Dizmaures/personal-finance-tracker">Personal Finance Tracker</a></h3>
+      <p>Track income and expenses, with interactive charts for spending by category and balance over time.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly"/>
     </td>
   </tr>
 </table>
