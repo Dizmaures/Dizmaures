@@ -1,10 +1,6 @@
-<div align="center">
+<div align="center"> <h1>Kristaps Zariņš</h1> <p><b>CS student · Web &amp; Python developer · Latvia</b></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:A78BFA,100:EC4899&height=180&section=header&text=Kristaps%20Zari%C5%86%C5%A1&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=CS%20student%20%C2%B7%20Web%20%26%20Python%20developer%20%C2%B7%20Latvia&descSize=17&descAlignY=60" width="100%" alt="Kristaps Zariņš"/>
-
-<a href="https://www.linkedin.com/in/kristapsxzarins/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:kristapsxzarins@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Open_to-internships_%26_collaborations-A78BFA?style=flat-square" alt="Open to internships and collaborations"/>
+<a href="https://www.linkedin.com/in/kristapsxzarins/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:kristapsxzarins@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a> <img src="https://img.shields.io/badge/Open_to-internships_%26_collaborations-A78BFA?style=flat-square" alt="Open to internships and collaborations"/>
 
 </div>
 
