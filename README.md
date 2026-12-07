@@ -40,7 +40,7 @@ Second-year Computer Science student from Latvia. I build websites and tools tha
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top">
       <h3><a href="https://github.com/Dizmaures/IlonaMua-WebSite">Ilona Mua Studio</a></h3>
       <p>Responsive website for a makeup and PMU studio.</p>
       <ul>
