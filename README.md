@@ -77,7 +77,7 @@ Second-year Computer Science student from Latvia. I build websites and tools tha
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
       <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly"/>
-      <p><a href="https://github.com/Dizmaures/personal-finance-tracker">💻 Code</a></p>
+      <p><a href="https://github.com/Dizmaures/personal-finance-tracker">Code</a></p>
     </td>
   </tr>
 </table>
