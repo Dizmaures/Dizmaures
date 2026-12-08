@@ -11,7 +11,7 @@
 
 ## About me
 
-Second-year Computer Science student from Latvia. I build websites and tools that real people use: multilingual business sites with booking and pricing, and Python apps that turn data into clear charts.
+Second-year Computer Science student from Latvia. I build websites and tools: multilingual business sites with booking and pricing, and Python apps that turn data into clear charts.
 
 - **Studying:** Computer Science (2nd year)
 - **Building now:** web apps and small tools
