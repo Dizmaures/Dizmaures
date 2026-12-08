@@ -27,7 +27,7 @@ Second-year Computer Science student from Latvia. I build websites and tools: mu
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Dizmaures/TroksDetailing">Troks Detailing</a></h3>
-      <p>Website for an auto detailing studio, used by real customers.</p>
+      <p>Website for an auto detailing studios.</p>
       <ul>
         <li>Multilingual: Latvian, Russian and English</li>
         <li>Price calculator and booking form with photo quotes</li>
